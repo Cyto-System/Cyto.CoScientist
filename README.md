@@ -2,7 +2,7 @@
 
 # CytoCoScientist
 
-**An AI co-scientist for bioinformatics and multi-omics research.**
+**An AI co-scientist for bioinformatics and multi-omics research.** CytoCoScientist uses the results of an analysis to decide what to try next. This showcase follows those decisions through a system diagram and five narrated studies.
 
 [System architecture](#system-architecture) · [Five case films](#case-films)
 
@@ -12,11 +12,15 @@ Given a research question and the available data, a central agent chooses whethe
 
 ![CytoCoScientist architecture: the research decision loop, a branching investigation and five applications](assets/research-cycle.png)
 
-In **a**, follow the loop from choosing an action to reviewing its outcome. In **b**, follow a branch back to an earlier hypothesis. A shared timeline records which conclusions survived review so later steps can use the corrected interpretation.
+**How to read the architecture**
+
+- **Explore alternatives (a–b).** The agent keeps competing hypotheses or programs rather than committing to its first answer. It can select one branch for further work and use a reviewer's critique to revise it.
+- **Check what the result supports.** A program can run correctly without answering the research question. In the lung cancer study, for example, a high survival-prediction score prompted a check of how the three assays had been combined, rather than automatic acceptance of the model.
+- **Carry corrections forward.** The research timeline links decisions to their supporting analyses. In the aortic dissection study, the agent withdrew a claim about chromatin contact while retaining the narrower observation that two blood assays implicated the same *SMAD3* region.
 
 ## Case films
 
-Panels **c–g** of the overview correspond to the five films below, in order.
+Panels **c–g** correspond to the films below. The first two follow **method development**: how to denoise single-cell counts and combine assays for survival prediction. The final three follow **cohort investigations**: how paired samples, cell composition, and the tissue or material assayed change what a biological observation can support.
 
 ### 01 · Single-cell RNA denoising
 
