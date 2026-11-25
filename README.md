@@ -1,12 +1,21 @@
 <p align="center">
-  <img src="assets/cytoco-logo.png" width="88" alt="">
+  <a href="https://github.com/Cyto-System">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_system_banner_dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_system_banner_light.svg">
+      <img alt="Cyto System - Beijing Zhongguancun Academy and BGI Research" src="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_system_banner_light.svg" width="84%">
+    </picture>
+  </a>
 </p>
 
-<h1 align="center">CytoCoScientist</h1>
+<h1 align="center">Cyto.CoScientist</h1>
+
+<p align="center"><strong>Within-Task Recursive Self-Improvement for Long-Horizon Autonomous Biological Research</strong></p>
 
 <p align="center">
-  <strong>Within-task recursive self-improvement (RSI)</strong><br>
-  An architecture for long-horizon autonomous research
+  <a href="https://github.com/Cyto-System"><img src="https://img.shields.io/badge/Family-Cyto%20System-1B6B63.svg" alt="Family: Cyto System"></a>
+  <img src="https://img.shields.io/badge/Method-Within--task%20RSI-2B6F88.svg" alt="Method: Within-task RSI">
+  <a href="#experiments"><img src="https://img.shields.io/badge/Studies-5%20biological%20case%20studies-1B6B63.svg" alt="Studies: 5 biological case studies"></a>
 </p>
 
 <p align="center">
