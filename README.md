@@ -1,11 +1,12 @@
 <p align="center">
   <a href="https://github.com/Cyto-System">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_system_banner_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_system_banner_light.svg">
-      <img alt="Cyto System - Beijing Zhongguancun Academy and BGI Research" src="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_system_banner_light.svg" width="84%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_logo_dark.svg">
+      <img src="https://raw.githubusercontent.com/Cyto-System/.github/main/profile/assets/cyto_logo_light.svg" width="28" height="28" align="absmiddle" alt="Cyto System">
     </picture>
   </a>
+  &nbsp;Cyto Model Family · <strong>Scientific Discovery Coordination Layer</strong><br>
+  <sub>Beijing Zhongguancun Academy · BGI Research</sub>
 </p>
 
 <h1 align="center">Cyto.CoScientist</h1>
