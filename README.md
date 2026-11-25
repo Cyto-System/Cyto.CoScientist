@@ -68,7 +68,7 @@ CytoCoScientist rejected a candidate that combined features from three assays wi
 
 ### Sepsis mortality: from single blood draws to within-patient trajectories
 
-Given a clinical question but no prespecified molecular hypothesis, CytoCoScientist identified public cohorts and tested competing explanations for patterns in single blood draws. In two cohorts, S100A8 and S100A9 could both be high even when APOA1 was relatively preserved. A single draw could not reveal whether those proteins had changed together over time. CytoCoScientist therefore redesigned the second round around changes from day 1 to day 7 within each patient. The resulting phenylalanine lead still requires independent longitudinal replication.
+Given a clinical question but no prespecified molecular hypothesis, CytoCoScientist identified public cohorts and tested competing explanations for patterns in single blood draws. In two cohorts, S100A8 and S100A9 could both be high even when APOA1 was relatively preserved. A single draw could not reveal whether those proteins had changed together over time. CytoCoScientist therefore redesigned the second round around changes from day 1 to day 7 within each patient. Relative to 19 reference amino acids, phenylalanine declined on average in both groups, but less so in non-survivors. The 95% confidence interval for the between-group difference included zero, leaving the mortality association unresolved.
 
 ### Esophageal cancer: distinguishing B-cell state changes from uncertain RNA origin
 
