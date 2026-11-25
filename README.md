@@ -78,9 +78,11 @@ In paired lymph nodes, memory B cells made up a smaller share of the B-cell popu
 
 Group averages suggested that both PBMC *MMP8* RNA and plasma MMP8 protein were elevated, yet one patient had high plasma protein without elevated PBMC *MMP8* RNA. Aligning measurements by patient identified a regional association at *SMAD3*: higher plasma cfDNA methylation tracked with lower chromatin accessibility in peripheral blood mononuclear cells across 13 cases. This does not establish regulation within cells. At CP6B, CytoCoScientist withdrew a proposed physical chromatin contact after review found no direct contact measurement.
 
-## Cyto System
+## Cyto.CoScientist in the Cyto Family
 
-**Cyto.CoScientist** is the scientific discovery coordination layer of the **Cyto** model family. It supports two kinds of long-horizon biological research: developing bioinformatics algorithms and investigating open-ended questions across omics datasets. Within a study, experimental results and methodological review guide revisions to hypotheses, programs, and analysis plans while the underlying model parameters remain fixed.
+**Cyto.CoScientist** is the scientific discovery coordination layer of the **Cyto** model family. Its role is to bring together evidence from the family’s spatial and temporal axes, formulate testable biological hypotheses, and identify what evidence would distinguish competing explanations.
+
+This repository presents five studies in bioinformatics algorithm development and open-ended multi-omics research. They illustrate within-task recursive self-improvement: as new results are reviewed, Cyto.CoScientist revises its hypotheses, programs, or analysis plans while the underlying model parameters remain fixed.
 
 Explore the [**Cyto-System** model family](https://github.com/Cyto-System).
 
