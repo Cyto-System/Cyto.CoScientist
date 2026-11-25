@@ -77,3 +77,19 @@ In paired lymph nodes, memory B cells made up a smaller share of the B-cell popu
 ### Acute aortic dissection: testing which cross-omics associations hold across patients
 
 Group averages suggested that both PBMC *MMP8* RNA and plasma MMP8 protein were elevated, yet one patient had high plasma protein without elevated PBMC *MMP8* RNA. Aligning measurements by patient identified a regional association at *SMAD3*: higher plasma cfDNA methylation tracked with lower chromatin accessibility in peripheral blood mononuclear cells across 13 cases. This does not establish regulation within cells. At CP6B, CytoCoScientist withdrew a proposed physical chromatin contact after review found no direct contact measurement.
+
+## Cyto System
+
+**Cyto.CoScientist** is the scientific discovery coordination layer of the **Cyto** model family. It supports two kinds of long-horizon biological research: developing bioinformatics algorithms and investigating open-ended questions across omics datasets. Within a study, experimental results and methodological review guide revisions to hypotheses, programs, and analysis plans while the underlying model parameters remain fixed.
+
+Explore the [**Cyto-System** model family](https://github.com/Cyto-System).
+
+## Institutions
+
+**Cyto.CoScientist** is jointly developed by **Beijing Zhongguancun Academy** and **BGI Research**.
+
+## License & Upstream Data Attribution
+
+See the repository’s [Apache License 2.0](LICENSE). For datasets used in the five studies, cite the original data sources listed in the technical report’s Supplementary Information and follow each provider’s access and reuse terms.
+
+The CMAISE cohort (PRJCA006118) and the in-house esophageal cancer and acute aortic dissection cohorts require data-provider authorization and are not available for public redistribution.
