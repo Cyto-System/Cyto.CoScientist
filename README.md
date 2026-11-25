@@ -48,32 +48,22 @@ All five studies run under fixed model parameters through the same within-task R
 | **04 · Lymph-node metastasis in esophageal squamous cell carcinoma**<br>Fig. 1f | Single-omics bioinformatics analysis | 110 single-cell libraries from 40 patients. CytoCoScientist identified 12 patients with paired nodes profiled on the C4 platform, comprising 102,676 B and plasma cells. | Compare B- and plasma-cell composition, states, and gene expression between metastatic and tumor-free nodes from the same patient. Distinguish recurrent from patient-specific responses and propose questions for independent validation, without assuming a dominant response. |
 | **05 · Acute aortic dissection**<br>Fig. 1g | Multi-omics integrative analysis | 13 preoperative patients and 5 healthy controls. A single blood draw per participant provided PBMC single-cell transcriptomics and single-cell chromatin accessibility, plasma proteomics, cell-free DNA methylation, and whole-genome sequencing data. | Compare cases and controls within each modality, then investigate associations linking genetic variation, epigenetic regulation, cell-type-specific transcription, protein abundance, and phenotype. Prioritize disease-associated cell populations and molecular features, screen for potential early-detection biomarkers, and propose experimental validation plans for high-priority biomarkers and candidate pathogenic pathways. |
 
-### Fig. 1c · Redesigning the single-cell RNA-seq denoising operator
+### Single-cell denoising: redesigning the operator when shrinkage stalled
 
-When further tuning of empirical Bayes shrinkage yielded little improvement, CytoCoScientist changed how each cell drew on its neighbors. The new operator pooled counts in a single step across reciprocal neighbors, restricted the genes retained from that step, and mixed the result with the cell’s observed profile. Mean squared error across the three tissues fell from 0.2723 before the redesign to 0.1940 after it. Subsequent refinements brought it to **0.1919**, below the published MAGIC baseline (0.2013).
+In cells with many observed transcripts, adding pseudocounts gave neighboring cells too little influence. CytoCoScientist retained the reciprocal-neighbor graph but replaced empirical Bayes shrinkage with a single count-propagation step. The new operator limited which genes received pooled signal and mixed that signal with each cell’s own profile to limit oversmoothing. On the fixed OpenProblems split, the same rule across all three tissues achieved **4.7% lower mean squared error** than the published MAGIC baseline.
 
-https://github.com/user-attachments/assets/e70500f2-abc5-4422-a5d8-9ed3871bf908
+### Lung adenocarcinoma: choosing a survival model on more than its score
 
-### Fig. 1d · Revising multi-omics risk prediction in lung adenocarcinoma
+CytoCoScientist rejected a candidate that combined features from three assays without calibrating their scales, despite its C-index of 0.6382. It developed a lower-scoring alternative (0.5954) that estimated risk separately for each assay. Converting those estimates to training-set percentiles before averaging them yielded a C-index of **0.6458**, 0.0508 above matched DeepProg. The 84-patient evaluation split informed model selection; it was not an external validation cohort.
 
-A model that concatenated features from three assays achieved a C-index of 0.6382, but review identified a mismatch in scale across assays. CytoCoScientist retained a lower-scoring alternative (0.5954) that estimated risk separately for each assay. Aligning the three risk estimates to training-set percentiles and averaging them yielded a **C-index of 0.6458**. The same 84-patient split guided model selection, so this score does not constitute external validation.
+### Sepsis mortality: from single blood draws to within-patient trajectories
 
-https://github.com/user-attachments/assets/53b80c9e-4962-492d-a841-b257d2d77212
+Given a clinical question but no prespecified molecular hypothesis, CytoCoScientist identified public cohorts and tested competing explanations for patterns in single blood draws. In two cohorts, S100A8 and S100A9 could both be high even when APOA1 was relatively preserved. A single draw could not reveal whether those proteins had changed together over time. CytoCoScientist therefore redesigned the second round around changes from day 1 to day 7 within each patient. The resulting phenylalanine lead still requires independent longitudinal replication.
 
-### Fig. 1e · Revising the study design for sepsis mortality
+### Esophageal cancer: distinguishing B-cell state changes from uncertain RNA origin
 
-Starting with the restricted-access CMAISE cohort and no prespecified molecular hypothesis, CytoCoScientist identified public cohorts and tested competing explanations for mortality-associated patterns. Review of the single-draw comparisons led it to examine **changes within the same patient** from day 1 to day 7. Among non-survivors, mean phenylalanine rose in absolute terms but fell relative to 19 reference amino acids. Whether the relative change differs by survival outcome remains unresolved.
+In paired lymph nodes, memory B cells made up a smaller share of the B-cell population in metastatic nodes, yet *TOP2A* expression within memory B cells rose in all 10 evaluable pairs. For *CXCL13*, an apparent decrease after filtering disappeared when the comparison used the same nine patients. Most *CXCL13*-positive cells labeled as B cells in metastatic nodes also carried T-cell markers. The data thus support a within-state change in *TOP2A*; assigning *CXCL13* to B cells requires localization in tissue.
 
-https://github.com/user-attachments/assets/749cd818-2f84-4550-8a93-17a737073797
+### Acute aortic dissection: testing which cross-omics associations hold across patients
 
-### Fig. 1f · Separating cell composition from expression in paired esophageal cancer lymph nodes
-
-Memory B cells accounted for a smaller share of the B-cell population in metastatic nodes, yet *TOP2A* expression within memory B cells increased in all 10 evaluable patient pairs. For *CXCL13*, an apparent reduction after filtering disappeared when CytoCoScientist compared **the same nine patients** before and after filtering. Most *CXCL13*-positive cells labeled as B cells in metastatic nodes also expressed T-cell markers, leaving the cellular source of the RNA unresolved.
-
-https://github.com/user-attachments/assets/931f0666-49a2-44bd-b93b-35838f77f269
-
-### Fig. 1g · Testing patient-level agreement across blood assays in acute aortic dissection
-
-Across 13 patients, higher plasma cell-free DNA methylation at *SMAD3* tracked with lower chromatin accessibility in peripheral blood mononuclear cells. This was the only one of 48 prespecified cross-material comparisons to pass multiple-testing correction (ρ = −0.841; adjusted *q* = 0.0091). It supports an association across patients, not regulation within cells. At a separate locus, **CP6B**, CytoCoScientist withdrew a physical chromatin contact interpretation after tracing it to records that did not measure contact.
-
-https://github.com/user-attachments/assets/9721d4fb-0535-4a88-a730-2000f1529d7a
+Group averages suggested that both PBMC *MMP8* RNA and plasma MMP8 protein were elevated, yet one patient had high plasma protein without elevated PBMC *MMP8* RNA. Aligning measurements by patient identified a regional association at *SMAD3*: higher plasma cfDNA methylation tracked with lower chromatin accessibility in peripheral blood mononuclear cells across 13 cases. This does not establish regulation within cells. At CP6B, CytoCoScientist withdrew a proposed physical chromatin contact after review found no direct contact measurement.
