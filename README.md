@@ -26,28 +26,28 @@ Panels **c–g** correspond to the films below. The first two follow **method de
 
 How much signal should a cell borrow from its neighbors? Follow the shift from a shared expression prior to a rule that pools counts while retaining the cell’s own profile.
 
-https://github.com/user-attachments/assets/426e78d3-e29c-4884-809e-e9a3502fa780
+https://github.com/user-attachments/assets/e70500f2-abc5-4422-a5d8-9ed3871bf908
 
 ### 02 · Lung adenocarcinoma survival
 
 Why reject a high-scoring model? See how reviewing the way three assays were combined led to separate risk estimates for RNA, miRNA and DNA methylation.
 
-https://github.com/user-attachments/assets/c7f6b19d-3054-43b9-b9ba-cea39fa85edf
+https://github.com/user-attachments/assets/53b80c9e-4962-492d-a841-b257d2d77212
 
 ### 03 · Sepsis mortality
 
 A single blood draw and a change within the same patient answer different questions. This film follows the switch to paired day 1 and day 7 samples—and why the mortality association remains unresolved.
 
-https://github.com/user-attachments/assets/401efc27-20f2-4ac4-8b1f-7a4129841599
+https://github.com/user-attachments/assets/749cd818-2f84-4550-8a93-17a737073797
 
 ### 04 · Paired lymph nodes in esophageal cancer
 
 Memory B cells made up a smaller share of the B-cell population in metastatic nodes, yet the remaining memory B cells expressed more *TOP2A*. Paired nodes reveal what an average across cells can hide.
 
-https://github.com/user-attachments/assets/5e7927a2-5bd8-453f-816d-76b4e38bac9e
+https://github.com/user-attachments/assets/931f0666-49a2-44bd-b93b-35838f77f269
 
 ### 05 · Acute aortic dissection
 
 Across patients, two blood assays pointed to the same *SMAD3* region. Follow the checks that distinguished a cross-material association from evidence of a mechanism within cells.
 
-https://github.com/user-attachments/assets/193fddc6-c74d-4476-9eb6-579731186b65
+https://github.com/user-attachments/assets/9721d4fb-0535-4a88-a730-2000f1529d7a
