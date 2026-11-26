@@ -9,6 +9,10 @@
   <sub>Beijing Zhongguancun Academy · BGI Research</sub>
 </p>
 
+<p align="center">
+  <img src="assets/cytoco_logo_cell.gif" width="120" height="120" alt="Cyto.CoScientist animated cell logo">
+</p>
+
 <h1 align="center">Cyto.CoScientist</h1>
 
 <p align="center"><strong>Within-Task Recursive Self-Improvement for Long-Horizon Autonomous Biological Research</strong></p>
@@ -62,31 +66,41 @@ All five studies run under fixed model parameters through the same within-task R
 
 In cells with many observed transcripts, adding pseudocounts gave neighboring cells too little influence. Cyto.CoScientist retained the reciprocal-neighbor graph but replaced empirical Bayes shrinkage with a single count-propagation step. The new operator limited which genes received pooled signal and mixed that signal with each cell’s own profile to reduce oversmoothing. On the fixed OpenProblems split, the same rule across all three tissues achieved **4.7% lower mean squared error** than the published MAGIC baseline.
 
-[Watch the OpenProblems case video (1:23)](videos/OpenProblems_case_demo_v5.mp4)
+https://github.com/user-attachments/assets/7a96f688-5ea4-4168-9a1e-4f39cba8bc80
+
+[Original MP4 (1:23)](videos/OpenProblems_case_demo_v5.mp4)
 
 ### Lung adenocarcinoma: choosing a survival model on more than its score
 
 Cyto.CoScientist rejected a candidate that combined features from three assays without calibrating their scales, despite its C-index of 0.6382. It developed a lower-scoring alternative (0.5954) that estimated risk separately for each assay. Converting those estimates to training-set percentiles before averaging them yielded a C-index of **0.6458**, 0.0508 above the DeepProg baseline on the same split. The 84-patient evaluation split informed model selection; it was not an external validation cohort.
 
-[Watch the TCGA-LUAD case video (1:28)](videos/TCGA-LUAD_case_demo_v5.mp4)
+https://github.com/user-attachments/assets/a615e4d3-61b0-4128-9901-4331cce39361
+
+[Original MP4 (1:28)](videos/TCGA-LUAD_case_demo_v5.mp4)
 
 ### Sepsis mortality: from single blood draws to within-patient trajectories
 
 Given a clinical question but no prespecified molecular hypothesis, Cyto.CoScientist identified public cohorts and tested competing explanations for patterns in single blood draws. In two cohorts, S100A8 and S100A9 could both be high even when APOA1 was relatively preserved. A single draw could not reveal whether those proteins had changed together over time. Cyto.CoScientist therefore redesigned the second round around changes from day 1 to day 7 within each patient. Relative to 19 reference amino acids, phenylalanine declined on average in both groups, but less so in non-survivors. The 95% confidence interval for the between-group difference included zero, leaving the mortality association unresolved.
 
-[Watch the Sepsis case video (1:21)](videos/Sepsis_case_demo_v5.mp4)
+https://github.com/user-attachments/assets/ecc5c8b8-09d9-4fb9-b1bc-74a79f6b642a
+
+[Original MP4 (1:21)](videos/Sepsis_case_demo_v5.mp4)
 
 ### Esophageal cancer: distinguishing B-cell state changes from uncertain RNA origin
 
 In paired lymph nodes, memory B cells made up a smaller share of the B-cell population in metastatic nodes, yet *TOP2A* expression within memory B cells was higher in metastatic nodes in all 10 evaluable pairs. For *CXCL13*, an apparent decrease after filtering disappeared when the comparison used the same nine patients. Most *CXCL13*-positive cells labeled as B cells in metastatic nodes also carried T-cell markers. The data thus support a within-state change in *TOP2A*; assigning *CXCL13* to B cells requires localization in tissue.
 
-[Watch the ESCC case video (1:29)](videos/ESCC_case_demo_v5.mp4)
+https://github.com/user-attachments/assets/f38b4aed-48ea-4799-82e5-04f06bf9a359
+
+[Original MP4 (1:29)](videos/ESCC_case_demo_v5.mp4)
 
 ### Acute aortic dissection: testing which cross-omics associations hold across patients
 
 Group averages suggested that both PBMC *MMP8* RNA and plasma MMP8 protein were elevated, yet one patient had high plasma protein without elevated PBMC *MMP8* RNA. Aligning measurements by patient identified a regional association at *SMAD3*: higher plasma cfDNA methylation tracked with lower PBMC chromatin accessibility across 13 cases. This does not establish regulation within cells. At CP6B, Cyto.CoScientist withdrew a proposed physical chromatin contact after review found no direct contact measurement.
 
-[Watch the Anzhen case video (1:25)](videos/Anzhen_case_demo_v5.mp4)
+https://github.com/user-attachments/assets/338e01a6-ab6a-429d-98a5-d05e391e3c05
+
+[Original MP4 (1:25)](videos/Anzhen_case_demo_v5.mp4)
 
 ## Cyto.CoScientist in the Cyto Family
 
