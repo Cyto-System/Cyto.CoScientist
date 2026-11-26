@@ -90,9 +90,9 @@ https://github.com/user-attachments/assets/ecc5c8b8-09d9-4fb9-b1bc-74a79f6b642a
 
 In paired lymph nodes, memory B cells made up a smaller share of the B-cell population in metastatic nodes, yet *TOP2A* expression within memory B cells was higher in metastatic nodes in all 10 evaluable pairs. For *CXCL13*, an apparent decrease after filtering disappeared when the comparison used the same nine patients. Most *CXCL13*-positive cells labeled as B cells in metastatic nodes also carried T-cell markers. The data thus support a within-state change in *TOP2A*; assigning *CXCL13* to B cells requires localization in tissue.
 
-https://github.com/user-attachments/assets/f38b4aed-48ea-4799-82e5-04f06bf9a359
+https://github.com/user-attachments/assets/c3de8dc4-db96-454f-a250-f1abae5fdb89
 
-[Original MP4 (1:29)](videos/ESCC_case_demo_v5.mp4)
+[Original MP4 (1:30)](videos/ESCC_case_demo_v6.mp4)
 
 ### Acute aortic dissection: testing which cross-omics associations hold across patients
 
