@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  This companion to the technical report presents five studies spanning<br>
+  This companion to the <a href="https://arxiv.org/abs/2611.37495"><strong>technical report (arXiv:2611.37495)</strong></a> presents five studies spanning<br>
   bioinformatics algorithm development and open-ended multi-omics investigation.
 </p>
 
