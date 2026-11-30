@@ -29,8 +29,8 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.37495"><img src="assets/badges/technical-report.svg" height="28" alt="Technical Report on arXiv"></a>
-  <a href="https://cyto-system.github.io/#model-coscientist"><img src="assets/badges/project-website.svg" height="28" alt="Project Website"></a>
+  <a href="https://arxiv.org/abs/2611.37495"><img src="assets/badges/technical-report.svg" width="280" height="40" alt="Technical Report on arXiv"></a>
+  <a href="https://cyto-system.github.io/#model-coscientist"><img src="assets/badges/project-website.svg" width="264" height="40" alt="Project Website"></a>
 </p>
 
 <p align="center">
