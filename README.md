@@ -30,7 +30,6 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.37495"><img src="assets/badges/technical-report.svg" alt="Technical Report on arXiv"></a>
-  &nbsp;
   <a href="https://cyto-system.github.io/#model-coscientist"><img src="assets/badges/project-website.svg" alt="Project Website"></a>
 </p>
 
