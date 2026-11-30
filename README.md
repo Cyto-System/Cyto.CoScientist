@@ -24,8 +24,14 @@
 </p>
 
 <p align="center">
-  This companion to the <a href="https://arxiv.org/abs/2611.37495"><strong>technical report (arXiv:2611.37495)</strong></a> presents five studies spanning<br>
-  bioinformatics algorithm development and open-ended multi-omics investigation.
+  This repository presents five studies spanning bioinformatics algorithm development<br>
+  and open-ended multi-omics investigation.
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2611.37495"><img src="assets/badges/technical-report.svg" alt="Technical Report on arXiv"></a>
+  &nbsp;
+  <a href="https://cyto-system.github.io/#model-coscientist"><img src="assets/badges/project-website.svg" alt="Project Website"></a>
 </p>
 
 <p align="center">
