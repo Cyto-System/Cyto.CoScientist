@@ -18,6 +18,8 @@
 <p align="center"><strong>Within-Task Recursive Self-Improvement for Long-Horizon Autonomous Biological Research</strong></p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2611.37495"><img src="https://img.shields.io/badge/arXiv-2611.37495-b31b1b.svg" alt="arXiv:2611.37495"></a>
+  <a href="https://cyto-system.github.io/#model-coscientist"><img src="https://img.shields.io/badge/Website-cyto--system.github.io-059669.svg" alt="Project Website"></a>
   <a href="https://github.com/Cyto-System"><img src="https://img.shields.io/badge/Family-Cyto%20System-1B6B63.svg" alt="Family: Cyto System"></a>
   <img src="https://img.shields.io/badge/Method-Within--Task%20RSI-2B6F88.svg" alt="Method: Within-Task RSI">
   <a href="#experiments"><img src="https://img.shields.io/badge/Studies-5%20biological%20case%20studies-1B6B63.svg" alt="Studies: 5 biological case studies"></a>
@@ -26,11 +28,6 @@
 <p align="center">
   This repository presents five studies spanning bioinformatics algorithm development<br>
   and open-ended multi-omics investigation.
-</p>
-
-<p align="center">
-  <a href="https://arxiv.org/abs/2611.37495"><img src="assets/badges/technical-report.svg" width="280" height="40" alt="Technical Report on arXiv"></a>
-  <a href="https://cyto-system.github.io/#model-coscientist"><img src="assets/badges/project-website.svg" width="264" height="40" alt="Project Website"></a>
 </p>
 
 <p align="center">
@@ -118,6 +115,28 @@ Explore the [**Cyto-System** model family](https://github.com/Cyto-System).
 ## Institutions
 
 **Cyto.CoScientist** is jointly developed by **Beijing Zhongguancun Academy** and **BGI Research**.
+
+## Citation
+
+If you use **Cyto.CoScientist** in your research, please cite the [technical report](https://arxiv.org/abs/2611.37495) ([PDF](https://arxiv.org/pdf/2611.37495)).
+
+```bibtex
+@article{huo2026cytocoscientist,
+  title         = {{CytoCoScientist}: Within-Task Recursive Self-Improvement for Autonomous Biological Research},
+  author        = {Huo, Jun and Pang, Junjie and Liao, Kai and Jin, Ruofan
+                   and Wang, Chuan and Wang, Yue and Shi, Xiaofeng and Wang, Di
+                   and Li, Qiuyi and He, Yuan and Gao, Yan and Zhang, Xiaorong
+                   and Sun, Meng and Zhang, Qian and Zhang, Yong and Deng, Ziqing
+                   and Li, Yuxiang and Qin, Tao and Xu, Xun and Liu, Haiguang
+                   and Yin, Qijin and Li, Shaoshuai},
+  journal       = {arXiv preprint arXiv:2611.37495},
+  year          = {2026},
+  eprint        = {2611.37495},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.37495}
+}
+```
 
 ## License & Upstream Data Attribution
 

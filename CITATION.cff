@@ -1,0 +1,100 @@
+cff-version: 1.2.0
+message: "If you use Cyto.CoScientist in your research, please cite the technical report below."
+title: Cyto.CoScientist
+repository-code: "https://github.com/Cyto-System/Cyto.CoScientist"
+authors:
+  - family-names: Huo
+    given-names: Jun
+  - family-names: Pang
+    given-names: Junjie
+  - family-names: Liao
+    given-names: Kai
+  - family-names: Jin
+    given-names: Ruofan
+  - family-names: Wang
+    given-names: Chuan
+  - family-names: Wang
+    given-names: Yue
+  - family-names: Shi
+    given-names: Xiaofeng
+  - family-names: Wang
+    given-names: Di
+  - family-names: Li
+    given-names: Qiuyi
+  - family-names: He
+    given-names: Yuan
+  - family-names: Gao
+    given-names: Yan
+  - family-names: Zhang
+    given-names: Xiaorong
+  - family-names: Sun
+    given-names: Meng
+  - family-names: Zhang
+    given-names: Qian
+  - family-names: Zhang
+    given-names: Yong
+  - family-names: Deng
+    given-names: Ziqing
+  - family-names: Li
+    given-names: Yuxiang
+  - family-names: Qin
+    given-names: Tao
+  - family-names: Xu
+    given-names: Xun
+  - family-names: Liu
+    given-names: Haiguang
+  - family-names: Yin
+    given-names: Qijin
+  - family-names: Li
+    given-names: Shaoshuai
+preferred-citation:
+  type: article
+  title: "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research"
+  authors:
+    - family-names: Huo
+      given-names: Jun
+    - family-names: Pang
+      given-names: Junjie
+    - family-names: Liao
+      given-names: Kai
+    - family-names: Jin
+      given-names: Ruofan
+    - family-names: Wang
+      given-names: Chuan
+    - family-names: Wang
+      given-names: Yue
+    - family-names: Shi
+      given-names: Xiaofeng
+    - family-names: Wang
+      given-names: Di
+    - family-names: Li
+      given-names: Qiuyi
+    - family-names: He
+      given-names: Yuan
+    - family-names: Gao
+      given-names: Yan
+    - family-names: Zhang
+      given-names: Xiaorong
+    - family-names: Sun
+      given-names: Meng
+    - family-names: Zhang
+      given-names: Qian
+    - family-names: Zhang
+      given-names: Yong
+    - family-names: Deng
+      given-names: Ziqing
+    - family-names: Li
+      given-names: Yuxiang
+    - family-names: Qin
+      given-names: Tao
+    - family-names: Xu
+      given-names: Xun
+    - family-names: Liu
+      given-names: Haiguang
+    - family-names: Yin
+      given-names: Qijin
+    - family-names: Li
+      given-names: Shaoshuai
+  journal: "arXiv preprint arXiv:2611.37495"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.37495"
