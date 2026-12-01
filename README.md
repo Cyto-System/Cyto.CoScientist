@@ -18,22 +18,18 @@
 <p align="center"><strong>Within-Task Recursive Self-Improvement for Long-Horizon Autonomous Biological Research</strong></p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.37495"><img src="https://img.shields.io/badge/arXiv-2611.37495-b31b1b.svg" alt="arXiv:2611.37495"></a>
-  <a href="https://cyto-system.github.io/#model-coscientist"><img src="https://img.shields.io/badge/Website-cyto--system.github.io-059669.svg" alt="Project Website"></a>
-  <a href="https://github.com/Cyto-System"><img src="https://img.shields.io/badge/Family-Cyto%20System-1B6B63.svg" alt="Family: Cyto System"></a>
-  <img src="https://img.shields.io/badge/Method-Within--Task%20RSI-2B6F88.svg" alt="Method: Within-Task RSI">
-  <a href="#experiments"><img src="https://img.shields.io/badge/Studies-5%20biological%20case%20studies-1B6B63.svg" alt="Studies: 5 biological case studies"></a>
+  <a href="https://arxiv.org/abs/2611.37495"><img src="https://img.shields.io/badge/Technical%20Report-arXiv-b31b1b.svg" alt="Technical Report on arXiv"></a>
+  <a href="https://cyto-system.github.io/#model-coscientist"><img src="https://img.shields.io/badge/Project%20Website-%E2%86%97-059669.svg" alt="Project Website"></a>
 </p>
 
 <p align="center">
-  This repository presents five studies spanning bioinformatics algorithm development<br>
-  and open-ended multi-omics investigation.
+  Five case studies span bioinformatics algorithm development and open-ended multi-omics investigation.
 </p>
 
 <p align="center">
-  <a href="#system-architecture"><strong>System architecture</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#experiments"><strong>Experiments</strong></a>
+  In this repository: <a href="#system-architecture">System architecture</a>
+  &nbsp;·&nbsp; <a href="#experiments">Five case studies</a>
+  &nbsp;·&nbsp; <a href="#citation">Citation</a>
 </p>
 
 ## System architecture
